@@ -8,6 +8,11 @@ html {
   /* apply a natural box layout model to all elements */
   box-sizing: border-box;
   background-color: $background-color;
+  /* the pattern only shows where there are margins around the reading column */
+  @include breakpoint($large) {
+    background-image: $background-pattern;
+    background-repeat: repeat;
+  }
   font-size: 16px;
 
   @include breakpoint($medium) {

@@ -29,7 +29,9 @@ $bodoni: "Bodoni MT", serif !default;
 $calisto: "Calisto MT", serif !default;
 $garamond: Garamond, serif !default;
 
-$etbook: et-book,Palatino,Palatino Linotype,Palatino LT STD,Book Antiqua,Georgia,serif;
+// $etbook: et-book,Palatino,Palatino Linotype,Palatino LT STD,Book Antiqua,Georgia,serif;
+$etbook: "ET Book", "Source Serif 4", "Libre Baskerville", Georgia, serif;
+
 
 $global-font-family: $etbook !default;
 $header-font-family: $etbook !default;
@@ -65,6 +67,8 @@ $lighter-gray: mix(#fff, $gray, 90%) !default;
 $solarized: #fffff8 !default;
 
 $background-color: $solarized !default;
+/* faint repeating octahedron pattern drawn over the background color */
+$background-pattern: url("../images/octahedron-pattern.svg") !default;
 $code-background-color: #fafafa !default;
 $code-background-color-dark: $light-gray !default;
 $text-color: #111 !default;
@@ -161,6 +165,9 @@ $max-width: $x-large !default;
 $right-sidebar-width-narrow: 100px !default;
 $right-sidebar-width: 200px !default;
 $right-sidebar-width-wide: 400px !default;
+
+/* max width of the reading column (~70 characters per line) */
+$content-max-width: 34rem !default;
 
 /*
    Other

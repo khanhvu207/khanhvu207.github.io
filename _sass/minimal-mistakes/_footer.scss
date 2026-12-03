@@ -15,6 +15,7 @@
   -webkit-animation-delay: 0.45s;
   animation-delay: 0.45s;
   background-color: $footer-background-color;
+  border-top: 1px solid $border-color; /* solid band, mirrors the masthead */
 
   footer {
     @include clearfix;

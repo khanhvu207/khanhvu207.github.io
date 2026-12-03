@@ -5,6 +5,7 @@
 .masthead {
   position: relative;
   border-bottom: 1px solid $border-color;
+  background-color: $background-color; /* solid band above the background pattern */
   -webkit-animation: $intro-transition;
   animation: $intro-transition;
   -webkit-animation-delay: 0.15s;

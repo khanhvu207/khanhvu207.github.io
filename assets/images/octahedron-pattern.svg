@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<!-- Background tile: two wireframe octahedra (hidden edges fainter). Generated geometrically. -->
+<g fill="none" stroke="#d4d4d0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round">
+<path d="M92.7 61.7L67.7 52.9M27.3 58.3L67.7 52.9M60.0 27.2L67.7 52.9M60.0 92.8L67.7 52.9M212.8 178.4L172.7 172.8M147.2 181.6L172.7 172.8M180.0 147.2L172.7 172.8M180.0 212.8L172.7 172.8" stroke-opacity="0.45"/>
+<path d="M92.7 61.7L60.0 27.2M92.7 61.7L60.0 92.8M92.7 61.7L52.3 67.1M27.3 58.3L60.0 27.2M27.3 58.3L60.0 92.8M27.3 58.3L52.3 67.1M60.0 27.2L52.3 67.1M60.0 92.8L52.3 67.1M212.8 178.4L180.0 147.2M212.8 178.4L180.0 212.8M212.8 178.4L187.3 187.2M147.2 181.6L180.0 147.2M147.2 181.6L180.0 212.8M147.2 181.6L187.3 187.2M180.0 147.2L187.3 187.2M180.0 212.8L187.3 187.2"/>
+</g>
+</svg>

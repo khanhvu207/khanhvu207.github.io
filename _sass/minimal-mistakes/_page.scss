@@ -35,6 +35,31 @@ body {
   flex: 1 0 auto;
 }
 
+/* Reading-column "clearing": a plain panel of the background color with
+   feathered edges sits behind the text column, so the background pattern
+   never runs under the text and only shows in the margins. */
+
+.archive,
+.page__inner-wrap {
+  position: relative;
+  isolation: isolate; /* keeps the panel's z-index: -1 behind this column's text only */
+}
+
+.archive::before,
+.page__inner-wrap::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -1rem;
+  bottom: 0;
+  left: -1rem;
+  width: calc(#{$content-max-width} + 2rem);
+  max-width: calc(100% + 2rem);
+  background-color: $background-color;
+  box-shadow: 0 0 1.5rem 1rem $background-color; /* soft fade into the pattern */
+  pointer-events: none;
+}
+
 .page {
   @include breakpoint($large) {
     float: right;
@@ -49,6 +74,7 @@ body {
 
   .page__inner-wrap {
     float: left;
+    max-width: $content-max-width; /* comfortable line length */
     margin-top: 1em;
     margin-left: 0;
     margin-right: 0;
@@ -70,7 +96,7 @@ body {
 
 .page__title {
   margin-top: 0;
-  line-height: 1;
+  line-height: 1.2;
 
   a {
     color: $text-color;
@@ -88,8 +114,14 @@ body {
 }
 
 .page__content {
+  h2,
+  h3,
+  h4 {
+    margin-top: 1.75em; /* clearer separation between sections */
+  }
+
   h2 {
-    padding-bottom: 0.5em;
+    padding-bottom: 0.3em;
     border-bottom: 1px solid $border-color;
   }
 

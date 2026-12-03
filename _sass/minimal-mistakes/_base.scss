@@ -5,8 +5,8 @@
 html {
   position: relative;
   min-height: 100%;
-  font-size: 1rem;
-  line-height: 1.2rem;
+  font-size: 1.2rem;
+  line-height: 1.6; /* unitless so it scales with each element's font size */
 }
 
 body {
@@ -32,7 +32,7 @@ h4,
 h5,
 h6 {
   margin: 1em 0 0.5em;
-  line-height: 1;
+  line-height: 1.25;
   font-family: $header-font-family;
   font-weight: bold;
 }
@@ -130,6 +130,9 @@ blockquote {
 /* links */
 
 a {
+  text-underline-offset: 0.15em;
+  text-decoration-thickness: 1px;
+
   &:focus {
     @extend %tab-focus;
   }
@@ -202,12 +205,31 @@ img {
   display: block; /* Makes the image a block-level element */
   margin: auto; /* Centers the block-level image within the figure */
   width: 800px; /* Your specified width */
+  max-width: 100%; /* never wider than the column (mobile) */
+  height: auto;
 }
 
 figcaption {
   /* This style is optional since the text-align on the figure element should already center the text */
 }
 
+
+/* KaTeX display equations: centered on the reading column. On small screens,
+   wide equations scroll horizontally instead of being clipped; on desktop
+   there is free space to the right of the column, so they simply extend
+   into it (no scrollbars). */
+
+.katex-display {
+  max-width: $content-max-width;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.2em 0;
+  scrollbar-width: thin;
+
+  @include breakpoint($large) {
+    overflow: visible;
+  }
+}
 
 /* Fix IE9 SVG bug */
 

@@ -75,4 +75,3 @@ Previously, I thought that the argument of the score function can be any paramet
 if the log-likehood function is sharp (curvature is high), we are fairly confident about the estimate, and vice versa, if the log-likelihood function is flat (curvature is small), we are not so sure about the estimate. -->
 Generally, Fisher information is a quantitative statement about the amount of information that the data provides about the parameter of interest.
 If the observed data is concentrated sharply around a small region, meaning that the underlying log-likelihood function $$p(\cdot \mid \theta)$$ which the data is drawn from is sharp (instead of being flat), then only a small number of parameters around $$\theta$$ will be consistent with the data.
-

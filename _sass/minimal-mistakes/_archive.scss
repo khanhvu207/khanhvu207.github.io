@@ -16,6 +16,10 @@
     width: calc(100% - #{$right-sidebar-width});
     padding-right: $right-sidebar-width;
   }
+
+  > * {
+    max-width: $content-max-width; /* comfortable line length */
+  }
 }
 
 .archive__item {
@@ -45,8 +49,17 @@
 
 .archive__item-title {
   margin-bottom: 0.25em;
-  font-family: $sans-serif-narrow;
-  line-height: initial;
+  font-family: $header-font-family;
+  line-height: 1.25;
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
   overflow: hidden;
   text-overflow: ellipsis;
 
@@ -74,7 +87,8 @@
 
 .archive__item-excerpt {
   margin-top: 0;
-  font-size: $type-size-6;
+  font-size: 0.9em;
+  color: $muted-text-color;
 
   & + p {
     text-indent: 0;
@@ -126,8 +140,8 @@
 
 .list__item {
   .page__meta {
-    margin: 0 0 4px;
-    font-size: 0.6em;
+    margin: 0 0 0.5em;
+    font-size: $type-size-6;
   }
 }
 
