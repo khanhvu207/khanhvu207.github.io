@@ -55,9 +55,15 @@ body {
   left: -1rem;
   width: calc(#{$content-max-width} + 2rem);
   max-width: calc(100% + 2rem);
-  background-color: $background-color;
-  box-shadow: 0 0 1.5rem 1rem $background-color; /* soft fade into the pattern */
+  /* small screens: the column spans the full width, so an opaque panel would
+     hide the pattern entirely; let it show through faintly instead */
+  background-color: rgba($background-color, 0.75);
   pointer-events: none;
+
+  @include breakpoint($large) {
+    background-color: $background-color;
+    box-shadow: 0 0 1.5rem 1rem $background-color; /* soft fade into the pattern */
+  }
 }
 
 .page {
